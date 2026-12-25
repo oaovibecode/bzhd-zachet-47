@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>БЖД — устный зачёт</title>
+<meta name="description" content="47 билетов по безопасности жизнедеятельности. Тренируй устный ответ, открывай подсказки и повторяй сложные темы.">
+<link rel="icon" href="icon.svg"><link rel="stylesheet" href="style.css">
+<script defer src="data.js"></script><script defer src="art.js"></script><script defer src="app.js"></script>
+</head><body>
+<header><div class="wrap top">
+<a class="brand" href="#train"><img src="icon.svg" width="38" height="38" alt="">БЖД</a>
+<nav><a href="#train" id="train">Тренировка</a><a href="#all" id="all">Все билеты</a><a href="#review" id="review">На повтор <span id="badge">0</span></a></nav>
+<div class="tools"><button id="theme" title="Сменить тему" aria-label="Сменить тему"></button><button id="help" title="Помощь" aria-label="Помощь"></button></div>
+</div></header>
+<main class="wrap"><div class="toolbar"><h1></h1><div id="options"></div></div><div id="content"></div></main>
+<dialog id="modal"><div id="message"></div><form method="dialog"><button value="close">Закрыть</button><button value="yes" id="sure" class="primary">Сбросить</button></form></dialog>
+<div id="toast" role="status"></div>
+</body></html>
